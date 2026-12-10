@@ -24,14 +24,7 @@ const Slide5 = (() => {
     own:[430, 640, 560, 420, 260], rows:[30, 690, 840, 80, 92, 280], font:30, mast:820, jib:90
   };
 
-  /* the pirate outfit, drawn on top of the fixed figure in its own coordinates, inside its moving body so it grows along */
-  const PIRATE = `
-    <path d="M92 100L152 128" stroke="var(--night)" stroke-width="5"/>
-    <circle cx="134" cy="118" r="14" fill="var(--night)" stroke="var(--cream)" stroke-width="3"/>
-    <path d="M46 74C58 54 76 52 80 50C80 6 160 6 160 50C164 52 182 54 194 74C150 58 90 58 46 74Z" fill="var(--night)" stroke="var(--cream)" stroke-width="4" stroke-linejoin="round"/>
-    <circle cx="120" cy="33" r="9" fill="var(--cream)"/>
-    <path d="M104 44L136 56M136 44L104 56" stroke="var(--cream)" stroke-width="5" stroke-linecap="round"/>`;
-  const pirate = (cls, w) => H.hakkochi(cls, w).replace(/<\/g>\s*<\/g>\s*<\/svg>/, `${PIRATE}</g></g></svg>`);
+  const pirate = H.pirate;
 
   const burst = (cls, x, y) => `<g transform="translate(${x} ${y})"><path class="${cls}" d="M0 -22V-46M0 22V46M-22 0H-46M22 0H46M-16 -16l-17 -17M16 -16l17 -17M-16 16l-17 17M16 16l17 17"
     stroke="var(--orange)" stroke-width="8" stroke-linecap="round" fill="none"/></g>`;

@@ -21,6 +21,9 @@
   --text:#f8fafc;
   --text-2:#b6c2d4;
   --hull:#a8412f;
+  --kraken:#8d6bc4;
+  --sail:#05070c;
+  --leather:#7a4d2b;
 
   --font-sans:'Inter',system-ui,'Segoe UI',sans-serif;
   --font-mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
@@ -133,3 +136,11 @@ body.cinema:not(.show-ui){cursor:none}
 .hkr[data-mood="wow"] :is(.e-wide,.mo-o){display:inline}
 
 @media (prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+
+/* Jonas carries its text in the picture: keep it taller on a phone */
+@media (max-aspect-ratio:1/1){#bap-jonas .art{height:200px}}
+
+/* the last slide: the parting picture fills the phone too, and the pirate keeps its own legs */
+@media (max-aspect-ratio:1/1){#finale .art{flex:1;height:auto}}
+#finale .r-leg{display:none}
+#finale .r-sparks,#finale .r-glow{display:none!important}

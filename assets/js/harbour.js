@@ -48,6 +48,15 @@ const Harbour = (() => {
     <circle cx="120" cy="52" r="12" fill="var(--lamp)" stroke="var(--night)" stroke-width="4"/>`;
   const captain = (cls, w) => hakkochi(cls, w).replace(/<\/g>\s*<\/g>\s*<\/svg>/, `${CAP}</g></g></svg>`);
 
+  /* the pirate outfit, drawn on top of the fixed figure in its own coordinates, inside its moving body so it grows along */
+  const PIRATE = `
+    <path d="M92 100L152 128" stroke="var(--night)" stroke-width="5"/>
+    <circle cx="134" cy="118" r="14" fill="var(--night)" stroke="var(--cream)" stroke-width="3"/>
+    <path d="M46 74C58 54 76 52 80 50C80 6 160 6 160 50C164 52 182 54 194 74C150 58 90 58 46 74Z" fill="var(--night)" stroke="var(--cream)" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="120" cy="33" r="9" fill="var(--cream)"/>
+    <path d="M104 44L136 56M136 44L104 56" stroke="var(--cream)" stroke-width="5" stroke-linecap="round"/>`;
+  const pirate = (cls, w) => hakkochi(cls, w).replace(/<\/g>\s*<\/g>\s*<\/svg>/, `${PIRATE}</g></g></svg>`);
+
   /* a stretch of quay from x = a to x = b, with its top at `ground` */
   const quay = (a, b, ground, water) => `
     <rect x="${a}" y="${ground}" width="${b - a}" height="${water - ground + 24}" rx="22" fill="var(--quay)"/>
@@ -83,5 +92,5 @@ const Harbour = (() => {
             </g>
           </g>`;
 
-  return { portrait, backdrop, ripples, code, ship, hakkochi, captain, quay, lighthouse, sign, workshop };
+  return { portrait, backdrop, ripples, code, ship, hakkochi, captain, pirate, quay, lighthouse, sign, workshop };
 })();
