@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="900" viewBox="0 0 860 900" role="img" aria-label="A deploy request goes from the Git repository to the API, which answers 202 and queues it in PostgreSQL. A worker runs an isolated build. When the result is ready Caddy switches the route, otherwise the previous version stays live.">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8b949e"/></marker></defs>
+<rect x="1" y="1" width="858" height="898" rx="20" fill="#0d1117" stroke="#30363d"/>
+<rect x="250.0" y="30" width="360" height="74" rx="16" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+<text x="430" y="63" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#e6edf3" text-anchor="middle" >Git repository</text>
+<text x="430" y="86" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="400" fill="#9da7b3" text-anchor="middle" >the URL of your website</text>
+<path d="M430 104V148" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="370.0" y="115" width="120" height="22" rx="11" fill="#0d1117" stroke="#30363d"/>
+<text x="430" y="130" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#9da7b3" text-anchor="middle" >deploy request</text>
+<rect x="250.0" y="150" width="360" height="74" rx="16" fill="#161b22" stroke="#58a6ff" stroke-width="2"/>
+<text x="430" y="183" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#e6edf3" text-anchor="middle" >API</text>
+<text x="430" y="206" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="400" fill="#9da7b3" text-anchor="middle" >accepts the request</text>
+<path d="M430 224V268" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="370.0" y="235" width="120" height="22" rx="11" fill="#0d1117" stroke="#30363d"/>
+<text x="430" y="250" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#9da7b3" text-anchor="middle" >202 Accepted</text>
+<rect x="250.0" y="270" width="360" height="74" rx="16" fill="#161b22" stroke="#a371f7" stroke-width="2"/>
+<text x="430" y="303" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#e6edf3" text-anchor="middle" >PostgreSQL queue</text>
+<text x="430" y="326" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="400" fill="#9da7b3" text-anchor="middle" >the job waits here</text>
+<path d="M430 344V388" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="250.0" y="390" width="360" height="74" rx="16" fill="#161b22" stroke="#a371f7" stroke-width="2"/>
+<text x="430" y="423" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#e6edf3" text-anchor="middle" >Worker</text>
+<text x="430" y="446" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="400" fill="#9da7b3" text-anchor="middle" >picks up the job</text>
+<path d="M430 464V508" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="250.0" y="510" width="360" height="74" rx="16" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+<text x="430" y="543" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#e6edf3" text-anchor="middle" >Isolated build container</text>
+<text x="430" y="566" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="400" fill="#9da7b3" text-anchor="middle" >clone and build, with strict limits</text>
+<path d="M430 584V626" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<path d="M430 628L520 673L430 718L340 673Z" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+<text x="430" y="679" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#e6edf3" text-anchor="middle" >Ready?</text>
+<path d="M340 673H230V738" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="259.0" y="651" width="52" height="22" rx="11" fill="#0d1117" stroke="#30363d"/>
+<text x="285" y="666" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#3fb950" text-anchor="middle" >yes</text>
+<path d="M520 673H630V738" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="549.0" y="651" width="52" height="22" rx="11" fill="#0d1117" stroke="#30363d"/>
+<text x="575" y="666" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#ff7b72" text-anchor="middle" >no</text>
+<rect x="50.0" y="740" width="360" height="74" rx="16" fill="#161b22" stroke="#3fb950" stroke-width="2"/>
+<text x="230" y="773" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#e6edf3" text-anchor="middle" >Caddy switches the route</text>
+<text x="230" y="796" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="400" fill="#9da7b3" text-anchor="middle" >the new version goes live</text>
+<rect x="450.0" y="740" width="360" height="74" rx="16" fill="#161b22" stroke="#ff7b72" stroke-width="2"/>
+<text x="630" y="773" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="19" font-weight="700" fill="#e6edf3" text-anchor="middle" >Previous version stays live</text>
+<text x="630" y="796" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="13" font-weight="400" fill="#9da7b3" text-anchor="middle" >a failed build changes nothing</text>
+<path d="M230 814V836" fill="none" stroke="#8b949e" stroke-width="2" marker-end="url(#a)"/>
+<rect x="80" y="838" width="300" height="42" rx="21" fill="#12261e" stroke="#3fb950" stroke-width="2"/>
+<text x="230" y="865" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="16" font-weight="700" fill="#7ee787" text-anchor="middle" >name.platform.localhost</text>
+</svg>

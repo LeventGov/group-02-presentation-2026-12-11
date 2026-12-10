@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="104" viewBox="0 0 860 104" role="img" aria-label="3 slides, HTML with CSS and JavaScript, GSAP 3.12.5, static with no build needed, works offline">
+<rect x="2" y="2" width="164" height="100" rx="16" fill="#0d1117" stroke="#63d2c1" stroke-opacity="0.55" stroke-width="1.5"/>
+<rect x="64" y="14" width="40" height="4" rx="2" fill="#63d2c1"/>
+<text x="84" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#e6edf3" text-anchor="middle" >3</text>
+<text x="84" y="83" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="700" fill="#63d2c1" text-anchor="middle" letter-spacing="1.8">SLIDES</text>
+<rect x="175" y="2" width="164" height="100" rx="16" fill="#0d1117" stroke="#ff7a59" stroke-opacity="0.55" stroke-width="1.5"/>
+<rect x="237" y="14" width="40" height="4" rx="2" fill="#ff7a59"/>
+<text x="257" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#e6edf3" text-anchor="middle" >HTML</text>
+<text x="257" y="83" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="700" fill="#ff7a59" text-anchor="middle" letter-spacing="1.8">CSS + JS</text>
+<rect x="348" y="2" width="164" height="100" rx="16" fill="#0d1117" stroke="#8ddf3c" stroke-opacity="0.55" stroke-width="1.5"/>
+<rect x="410" y="14" width="40" height="4" rx="2" fill="#8ddf3c"/>
+<text x="430" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#e6edf3" text-anchor="middle" >GSAP</text>
+<text x="430" y="83" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="700" fill="#8ddf3c" text-anchor="middle" letter-spacing="1.8">VERSION 3.12.5</text>
+<rect x="521" y="2" width="164" height="100" rx="16" fill="#0d1117" stroke="#a371f7" stroke-opacity="0.55" stroke-width="1.5"/>
+<rect x="583" y="14" width="40" height="4" rx="2" fill="#a371f7"/>
+<text x="603" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#e6edf3" text-anchor="middle" >Static</text>
+<text x="603" y="83" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="700" fill="#a371f7" text-anchor="middle" letter-spacing="1.8">NO BUILD NEEDED</text>
+<rect x="694" y="2" width="164" height="100" rx="16" fill="#0d1117" stroke="#58a6ff" stroke-opacity="0.55" stroke-width="1.5"/>
+<rect x="756" y="14" width="40" height="4" rx="2" fill="#58a6ff"/>
+<text x="776" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="28" font-weight="800" fill="#e6edf3" text-anchor="middle" >Offline</text>
+<text x="776" y="83" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif" font-size="11" font-weight="700" fill="#58a6ff" text-anchor="middle" letter-spacing="1.8">READY</text>
+</svg>

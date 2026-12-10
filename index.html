@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>group-02-netlify-clone · 11 December 2026</title>
+<link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+<div id="stage">
+  <header id="top"><span class="brand">group-02-netlify-clone</span><span class="date">Group 02 · 11 December 2026</span></header>
+
+  <!-- 1 · What is Netlify: a push becomes a live site; our version does it on one machine -->
+  <section class="scene" id="s1" aria-label="What is Netlify: push, build, live, on an address ending in netlify.app. Our version does this on one machine: you ask for a deployment and the site gets an address ending in platform.localhost. Your repository stays a normal repository, with no config file of ours.">
+    <h1 class="h">What is Netlify?</h1>
+    <div class="art" aria-hidden="true"></div>
+    <p class="line">your repo stays a normal repo <span>·</span> no config file of ours</p>
+    <p class="team">Group 02 — Jonas Lesage · Levent Govaerts · Season Thapa · Victoria Ghoos</p>
+  </section>
+
+  <!-- 2 · It has a face now: dashboard and CLI on the same API -->
+  <section class="scene" id="s2" aria-label="It has a face now: in the dashboard you log in, deploy and follow the log until the version is live. In the terminal you log in and list your projects. There is one API behind both.">
+    <h2 class="h">It has a face now</h2>
+    <div class="art" aria-hidden="true"></div>
+  </section>
+
+  <!-- 3 · Live demo: fix a typo and deploy, the old version stays online meanwhile -->
+  <section class="scene" id="s3" aria-label="Live demo: spot the typo, fix it on GitHub, deploy, refresh. The old version, saying Welcom to our site, stays online while the new one, saying Welcome to our site, builds.">
+    <h2 class="h">Live dmeo</h2>
+    <div class="art" aria-hidden="true"></div>
+    <p class="line">the old version stays online while the new one builds</p>
+    <p class="team"><a href="http://platform.localhost" target="_blank" rel="noopener">platform.localhost</a></p>
+  </section>
+
+  <nav id="controls" aria-label="Presentation controls">
+    <button id="b-toc" aria-label="Contents (T)" title="Contents (T)" aria-expanded="false" aria-controls="toc"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1"/></svg></button>
+    <button id="b-prev" aria-label="Previous slide (Left arrow)"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button id="b-play" aria-label="Pause (Space)">
+      <svg class="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg>
+      <svg class="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7Z"/></svg>
+    </button>
+    <button id="b-next" aria-label="Next slide (Right arrow)"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    <button id="b-replay" aria-label="Replay this slide (R)" title="Replay this slide (R)"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 1 0 2.2-5.1M7 3v4.2h4.2"/></svg></button>
+    <button id="b-auto" aria-pressed="false" aria-label="Cinema mode (C)" title="Cinema mode: auto-play and hide controls (C)"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM7 6v12M17 6v12M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></button>
+  </nav>
+  <nav id="toc" aria-label="Contents" hidden><ol></ol></nav>
+  <div id="counter" aria-live="polite"><b id="c-cur">01</b> / <span id="c-tot">01</span></div>
+  <div id="progress" role="presentation"><div id="bar"></div></div>
+</div>
+
+<script src="assets/js/gsap.min.js"></script>
+<script src="assets/js/hakkochi-rig.js"></script>
+<script src="assets/js/harbour.js"></script>
+<script src="assets/js/slide1.js"></script>
+<script src="assets/js/slide2.js"></script>
+<script src="assets/js/slide3.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
