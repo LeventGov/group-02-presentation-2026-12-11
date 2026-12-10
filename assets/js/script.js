@@ -27,7 +27,7 @@ scenes.forEach(sc => { words[sc.id] = splitWords($('.h', sc)); });
 const newTL = () => gsap.timeline({ defaults:{ ease:'power3.out' } });
 const heading = (tl, id) => { gsap.set(words[id], { yPercent:118, rotation:6 }); tl.to(words[id], { yPercent:0, rotation:0, duration:1, stagger:.06 }, 0); };
 
-const SCENES = { s1:Slide1, s2:Slide2, s3:Slide3, s4:Slide4, s5:Slide5, s6:Slide6 };
+const SCENES = { s1:Slide1, s2:Slide2, s3:Slide3, s4:Slide4, s5:Slide5, s6:Slide6, s7:Slide7 };
 Object.values(SCENES).forEach(s => s.init({ newTL, heading }));
 
 let cur = -1, playing = true, auto = false, tl = null, holdCall = null;
