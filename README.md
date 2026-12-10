@@ -6,7 +6,7 @@
 
 Presentation of **11 December 2026**: animated slides about our self-hosted deployment platform.
 
-<img src="docs/stats.svg" alt="5 slides, HTML with CSS and JavaScript, GSAP 3.12.5, static with no build needed, works offline" width="800">
+<img src="docs/stats.svg" alt="6 slides, HTML with CSS and JavaScript, GSAP 3.12.5, static with no build needed, works offline" width="800">
 
 <img src="docs/preview.jpg" alt="Slide 2: the dashboard and the command line use the same API" width="800">
 
@@ -77,6 +77,7 @@ This repository holds our presentation as a plain static website. That makes it 
 | 3 | Live demo | Fix a typo, deploy, and the old version stays online while the new one builds |
 | 4 | What is a container? | A closed box on our machine: it cannot reach the other apps |
 | 5 | A hostile build | Five attacks from inside the build, each one stopped by a limit |
+| 6 | Node.js apps run too | Live once it answers, a fresh container when it stops answering |
 
 More slides follow.
 
