@@ -33,11 +33,25 @@ const Slide4 = (() => {
     ${door('door-r', x, g - h, w / 2, h, color)}
     <rect x="${x - w / 2}" y="${g - h}" width="${w}" height="${h}" rx="10" fill="none" stroke="${color}" stroke-width="18"/>`;
 
-  const neighbour = n => {
+  /* the neighbours dress up, so they read as other apps: a cook and a music fan.
+     Drawn on top of the fixed figure, in its own coordinates. */
+  const OUTFITS = [
+    `<g stroke="var(--ink)" stroke-width="5" stroke-linejoin="round">
+       <path d="M82 46C54 44 56 4 88 12C92 -14 148 -14 152 12C184 4 186 44 158 46Z" fill="var(--cream)"/>
+       <rect x="80" y="44" width="80" height="26" rx="6" fill="var(--cream)"/>
+       <path d="M120 175L94 162V188ZM120 175L146 162V188Z" fill="var(--hull)"/>
+       <circle cx="120" cy="175" r="7" fill="var(--hull)"/></g>`,
+    `<path d="M30 108C30 -14 210 -14 210 108" stroke="var(--ink)" stroke-width="18" fill="none"/>
+     <path d="M30 108C30 -14 210 -14 210 108" stroke="var(--lamp)" stroke-width="8" fill="none"/>
+     <g fill="var(--lamp)" stroke="var(--ink)" stroke-width="5">
+       <rect x="14" y="86" width="34" height="58" rx="15"/><rect x="192" y="86" width="34" height="58" rx="15"/></g>`
+  ];
+
+  const neighbour = (n, i) => {
     const [x, g, w, h, m] = n;
     return `<g class="other">
       ${back(n)}
-      <g transform="translate(${x} ${g - 8})">${H.hakkochi('hk-other', m)}</g>
+      <g transform="translate(${x} ${g - 8})">${H.hakkochi('hk-other', m).replace('</svg>', `${OUTFITS[i]}</svg>`)}</g>
       ${front(n, 'var(--text-2)')}
       <text x="${x}" y="${g - h - 24}" text-anchor="middle" font-size="26" fill="var(--text-2)">other app</text>
     </g>`;
