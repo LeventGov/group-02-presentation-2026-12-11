@@ -6,7 +6,7 @@
 
 Presentation of **11 December 2026**: animated slides about our self-hosted deployment platform.
 
-<img src="docs/stats.svg" alt="8 slides, HTML with CSS and JavaScript, GSAP 3.12.5, static with no build needed, works offline" width="800">
+<img src="docs/stats.svg" alt="10 slides, HTML with CSS and JavaScript, GSAP 3.12.5, static with no build needed, works offline" width="800">
 
 <img src="docs/preview.jpg" alt="Slide 2: the dashboard and the command line use the same API" width="800">
 
@@ -80,6 +80,8 @@ This repository holds our presentation as a plain static website. That makes it 
 | 6 | Node.js apps run too | Live once it answers, a fresh container when it stops answering |
 | 7 | Who owns what | Your projects are yours; the admin can block and delete |
 | 8 | Next week | A departure board with what is planned next |
+| 9 | BAP: crash recovery (Season) | A crane carries a deployment along the pipeline until the power cuts out |
+| 10 | BAP: zero-downtime reloads (Victoria) | Caddy as a lighthouse that moves its beam from v1 to v2 while requests sail in |
 
 More slides follow.
 

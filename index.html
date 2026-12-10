@@ -63,6 +63,35 @@
     <div class="art" aria-hidden="true"></div>
   </section>
 
+  <!-- Bachelor thesis · Season: crash recovery -->
+  <section class="scene bap" id="bap-season" aria-label="Bachelor thesis of Season: crash recovery. A crane carries a container along clone, build, copy and go-live until the power cuts out; both words just are struck through.">
+    <p class="eyebrow">BAP · Season</p>
+    <h2 class="h">"Just build, just deploy" — until a crane cuts out</h2>
+    <p class="sub">Kill or stall a worker mid-pipeline, and neither "just" holds.</p>
+    <div class="art" aria-hidden="true"></div>
+    <ol class="cards pics">
+      <li><div class="pic" aria-hidden="true"></div><p><b>Left behind outside the DB</b>Orphan containers, networks &amp; half-written folders.</p></li>
+      <li><div class="pic" aria-hidden="true"></div><p><b>Lost, or live twice?</b><code>SIGKILL</code> and zombie workers: do leases, fencing &amp; outbox hold?</p></li>
+      <li><div class="pic" aria-hidden="true"></div><p><b>DB says 2, Docker runs 3</b>A crashed build keeps running when attempt 2 starts.</p></li>
+    </ol>
+    <p class="strip"><i>Research question: what stays behind after a worker crash, and how far can recovery go?</i></p>
+  </section>
+
+  <!-- Bachelor thesis · Victoria: routing -->
+  <section class="scene bap" id="bap-victoria" aria-label="Bachelor thesis of Victoria: routing. Caddy is a lighthouse whose beam moves from v1 to v2 while boats, the requests, keep sailing in.">
+    <p class="eyebrow">BAP · Victoria</p>
+    <h2 class="h">Zero-downtime reloads still drop requests</h2>
+    <p class="sub">How close to zero errors can one machine switch versions, and where is Caddy's limit?</p>
+    <div class="art" aria-hidden="true"></div>
+    <ol class="cards">
+      <li data-tone="measured"><b>measured</b>A running request finishes on v1. Stop v1 too early: 502, so drain first.</li>
+      <li data-tone="measured"><b>measured</b>~1 reload in 5 drops a request (310 reloads, ~2 000 req/s).</li>
+      <li data-tone="test"><b>to test</b>Version skew: an old page asks for old files. 404?</li>
+      <li data-tone="limit"><b>known limit</b>WebSockets: one deploy disconnects every project.</li>
+    </ol>
+    <p class="strip"><strong>What I will research:</strong> repeat on our compose stack · define "error" up front · platform fix or Caddy limit?</p>
+  </section>
+
   <nav id="controls" aria-label="Presentation controls">
     <button id="b-toc" aria-label="Contents (T)" title="Contents (T)" aria-expanded="false" aria-controls="toc"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1"/></svg></button>
     <button id="b-prev" aria-label="Previous slide (Left arrow)"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
@@ -90,6 +119,8 @@
 <script src="assets/js/slide6.js"></script>
 <script src="assets/js/slide7.js"></script>
 <script src="assets/js/slide8.js"></script>
+<script src="assets/js/bap-season.js"></script>
+<script src="assets/js/bap-victoria.js"></script>
 <script src="assets/js/script.js"></script>
 </body>
 </html>

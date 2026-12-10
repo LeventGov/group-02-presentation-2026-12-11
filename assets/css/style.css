@@ -88,6 +88,34 @@ body.cinema:not(.show-ui){cursor:none}
 
 .team a{color:var(--teal-light)}
 
+/* ───────────── Bachelor thesis slides ───────────── */
+.bap>*{position:relative;z-index:1;flex:none}
+.bap .art{flex:1;min-height:0;z-index:0}
+.bap .h{font-size:max(calc(var(--u)*2.7),22px)}
+.eyebrow{font-family:var(--font-mono);font-size:max(calc(var(--u)*1),12px);color:var(--teal-light);margin-bottom:calc(var(--u)*.4)}
+.sub{margin-top:calc(var(--u)*.7);font-size:max(calc(var(--u)*1.35),12px);color:var(--text-2)}
+.bap code{font-family:var(--font-mono);font-size:.92em;color:var(--text)}
+.cards{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:calc(var(--u)*.9);list-style:none;margin:calc(var(--u)*.6) 0 0;padding:0}
+.cards li{--tone:var(--teal-light);background:var(--night);border-top:3px solid var(--tone);border-radius:8px;
+  padding:calc(var(--u)*.7) calc(var(--u)*.9);font-size:max(calc(var(--u)*1.2),11px);line-height:1.35}
+.cards b{display:block;color:var(--tone);margin-bottom:.25em;font-weight:600}
+.cards li[data-tone="measured"]{--tone:var(--green)}
+.cards li[data-tone="test"]{--tone:var(--lamp)}
+.cards li[data-tone="limit"]{--tone:#9aa8c0}
+.strip{margin-top:calc(var(--u)*.8);font-size:max(calc(var(--u)*1.15),11px);color:var(--text-2);line-height:1.35}
+.strip strong{color:var(--text);font-weight:600}
+.cards .pic svg{display:block;width:100%;height:calc(var(--u)*8);margin-bottom:calc(var(--u)*.5)}
+.cards .pic text{font-family:var(--font-mono)}
+@media (max-aspect-ratio:1/1){
+  .cards{grid-auto-flow:row;gap:5px}
+  .cards.pics li{display:grid;grid-template-columns:84px 1fr;gap:10px;align-items:center}
+  .cards .pic svg{height:40px;margin:0}
+}
+@media (max-height:560px),(max-width:420px){
+  .bap{overflow-y:auto}
+  .bap .art{flex:none;height:120px}
+}
+
 /* ───────────── Drawing ───────────── */
 .art text{font-family:var(--font-mono);font-weight:500;font-variant-ligatures:none}
 .sign rect{fill:var(--night);stroke:#7d8ca6;stroke-width:3}

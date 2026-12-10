@@ -40,6 +40,14 @@ const Harbour = (() => {
     return `<g class="${cls}">${HAKKOCHI_SVG.replace('<svg ', `<svg x="${-130 * k}" y="${-218 * k}" width="${w}" height="${240 * k}" overflow="visible" `)}</g>`;
   };
 
+  /* Hakkochi with a captain's cap, drawn over the fixed figure inside its moving body */
+  const CAP = `
+    <path d="M60 66C46 22 84 14 120 14S194 22 180 66Z" fill="var(--cream)" stroke="var(--night)" stroke-width="5" stroke-linejoin="round"/>
+    <rect x="62" y="50" width="116" height="20" rx="6" fill="var(--night)"/>
+    <path d="M70 70Q120 90 170 70" fill="none" stroke="var(--night)" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="120" cy="52" r="12" fill="var(--lamp)" stroke="var(--night)" stroke-width="4"/>`;
+  const captain = (cls, w) => hakkochi(cls, w).replace(/<\/g>\s*<\/g>\s*<\/svg>/, `${CAP}</g></g></svg>`);
+
   /* a stretch of quay from x = a to x = b, with its top at `ground` */
   const quay = (a, b, ground, water) => `
     <rect x="${a}" y="${ground}" width="${b - a}" height="${water - ground + 24}" rx="22" fill="var(--quay)"/>
@@ -75,5 +83,5 @@ const Harbour = (() => {
             </g>
           </g>`;
 
-  return { portrait, backdrop, ripples, code, ship, hakkochi, quay, lighthouse, sign, workshop };
+  return { portrait, backdrop, ripples, code, ship, hakkochi, captain, quay, lighthouse, sign, workshop };
 })();

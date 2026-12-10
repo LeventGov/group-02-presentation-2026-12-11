@@ -18,14 +18,6 @@ const Slide7 = (() => {
     signs:[[450, 900, 820], [450, 972, 820], [450, 1044, 820]], font:30
   };
 
-  /* the captain's cap of the harbour master, drawn over the fixed figure inside its moving body */
-  const CAP = `
-    <path d="M60 66C46 22 84 14 120 14S194 22 180 66Z" fill="var(--cream)" stroke="var(--night)" stroke-width="5" stroke-linejoin="round"/>
-    <rect x="62" y="50" width="116" height="20" rx="6" fill="var(--night)"/>
-    <path d="M70 70Q120 90 170 70" fill="none" stroke="var(--night)" stroke-width="11" stroke-linecap="round"/>
-    <circle cx="120" cy="52" r="12" fill="var(--lamp)" stroke="var(--night)" stroke-width="4"/>`;
-  const captain = (cls, w) => H.hakkochi(cls, w).replace(/<\/g>\s*<\/g>\s*<\/svg>/, `${CAP}</g></g></svg>`);
-
   const plate = (x, y, label, fill = 'var(--cream)', ink = 'var(--ink)') => `<g transform="translate(${x} ${y})">
     <rect x="-80" y="-23" width="160" height="46" rx="10" fill="${fill}" stroke="var(--night)" stroke-width="4"/>
     <text y="9" text-anchor="middle" font-size="26" fill="${ink}">${label}</text></g>`;
@@ -68,7 +60,7 @@ const Slide7 = (() => {
       ${badge(A, top + 52, 'your-live', 'LIVE', 'var(--green)')}
       <g transform="translate(${A} ${g - 8})"><g class="walk">${H.hakkochi('hk-your', m)}</g></g>
       <g class="refused">${badge(left - 62, top + 70, 'r404', '404', 'var(--orange)')}</g>
-      <g transform="translate(${mx} ${qg})">${captain('hk-master', mw)}</g>
+      <g transform="translate(${mx} ${qg})">${H.captain('hk-master', mw)}</g>
       ${plate(mx, qg - mw - 40, 'admin', 'var(--lamp)')}
       ${['your projects are yours', 'admin can block a user', 'admin can delete']
         .map((label, i) => { const [sx, sy, sw] = L.signs[i]; return H.sign(`step${i}`, sx, sy, sw, 56, L.font, label); }).join('')}
