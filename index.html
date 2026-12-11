@@ -1,159 +1,236 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>group-02-netlify-clone · 11 December 2026</title>
-<link href="assets/css/style.css" rel="stylesheet">
-</head>
-<body>
-<div id="stage">
-  <header id="top"><span class="brand">group-02-netlify-clone</span><span class="date">Group 02 · 11 December 2026</span></header>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>group-02-netlify-clone · 11 December 2026</title>
+		<link href="assets/css/style.css" rel="stylesheet" />
+	</head>
+	<body>
+		<div id="stage">
+			<header id="top"><span class="brand">group-02-netlify-clone</span><span class="date">Group 02 · 11 December 2026</span></header>
 
-  <!-- 1 · What is Netlify: a push becomes a live site; our version does it on one machine -->
-  <section class="scene" id="s1" aria-label="What is Netlify: push, build, live, on an address ending in netlify.app. Our version does this on one machine: you ask for a deployment and the site gets an address ending in platform.localhost. Your repository stays a normal repository, with no config file of ours.">
-    <h1 class="h">What is Netlify?</h1>
-    <div class="art" aria-hidden="true"></div>
-    <p class="line">your repo stays a normal repo <span>·</span> no config file of ours</p>
-    <p class="team">Group 02 — Jonas Lesage · Levent Govaerts · Season Thapa · Victoria Ghoos</p>
-  </section>
+			<!-- 1 · What is Netlify: a push becomes a live site; our version does it on one machine -->
+			<section
+				class="scene"
+				id="s1"
+				aria-label="What is Netlify: push, build, live, on an address ending in netlify.app. Our version does this on one machine: you ask for a deployment and the site gets an address ending in platform.localhost. Your repository stays a normal repository, with no config file of ours."
+			>
+				<h1 class="h">What is Netlify?</h1>
+				<div class="art" aria-hidden="true"></div>
+				<p class="line">your repo stays a normal repo <span>·</span> no config file of ours</p>
+				<p class="team">Group 02 — Jonas Lesage · Levent Govaerts · Season Thapa · Victoria Ghoos</p>
+			</section>
 
-  <!-- 2 · It has a face now: dashboard and CLI on the same API -->
-  <section class="scene" id="s2" aria-label="It has a face now: in the dashboard you log in, deploy and follow the log until the version is live. In the terminal you log in and list your projects. There is one API behind both.">
-    <h2 class="h">It has a face now</h2>
-    <div class="art" aria-hidden="true"></div>
-  </section>
+			<!-- 2 · It has a face now: dashboard and CLI on the same API -->
+			<section
+				class="scene"
+				id="s2"
+				aria-label="It has a face now: in the dashboard you log in, deploy and follow the log until the version is live. In the terminal you log in and list your projects. There is one API behind both."
+			>
+				<h2 class="h">It has a face now</h2>
+				<div class="art" aria-hidden="true"></div>
+			</section>
 
-  <!-- 3 · Live demo: fix a typo and deploy, the old version stays online meanwhile -->
-  <section class="scene" id="s3" aria-label="Live demo: spot the typo, fix it on GitHub, deploy, refresh. The old version, saying Welcom to our site, stays online while the new one, saying Welcome to our site, builds.">
-    <!-- LIVE DEMO TYPO: change "dmeo" to "demo" in the line below, commit, deploy, refresh -->
-    <h2 class="h">Live dmeo</h2>
-    <div class="art" aria-hidden="true"></div>
-    <p class="line">the old version stays online while the new one builds</p>
-    <p class="team"><a href="http://platform.localhost" target="_blank" rel="noopener">platform.localhost</a></p>
-  </section>
+			<!-- 3 · Live demo: fix a typo and deploy, the old version stays online meanwhile -->
+			<section
+				class="scene"
+				id="s3"
+				aria-label="Live demo: spot the typo, fix it on GitHub, deploy, refresh. The old version, saying Welcom to our site, stays online while the new one, saying Welcome to our site, builds."
+			>
+				<!-- LIVE DEMO TYPO: change "dmeo" to "demo" in the line below, commit, deploy, refresh -->
+				<h2 class="h">Live demo</h2>
+				<div class="art" aria-hidden="true"></div>
+				<p class="line">the old version stays online while the new one builds</p>
+				<p class="team"><a href="http://platform.localhost" target="_blank" rel="noopener">platform.localhost</a></p>
+			</section>
 
-  <!-- 4 · What is a container: a closed box on our machine that cannot reach the other apps -->
-  <section class="scene" id="s4" aria-label="What is a container: a closed box on our machine. A crane lowers a box around Hakkochi and the doors close. It calls to the left and to the right, but the call stops at the wall: no neighbours, it cannot reach the other apps.">
-    <h2 class="h">What is a container?</h2>
-    <div class="art" aria-hidden="true"></div>
-  </section>
+			<!-- 4 · What is a container: a closed box on our machine that cannot reach the other apps -->
+			<section
+				class="scene"
+				id="s4"
+				aria-label="What is a container: a closed box on our machine. A crane lowers a box around Hakkochi and the doors close. It calls to the left and to the right, but the call stops at the wall: no neighbours, it cannot reach the other apps."
+			>
+				<h2 class="h">What is a container?</h2>
+				<div class="art" aria-hidden="true"></div>
+			</section>
 
-  <!-- 5 · A hostile build: five attacks, each one stopped by a limit of the build container -->
-  <section class="scene" id="s5" aria-label="A hostile build: Hakkochi as a pirate tries five attacks. Break out: no root, no Docker socket. Copy itself: max 256 processes. Hog the CPU: max 1 CPU. Blow up: memory 1 GiB, output 1 GiB. Never stops: removed after 300 seconds.">
-    <h2 class="h">A hostile build</h2>
-    <div class="art" aria-hidden="true"></div>
-  </section>
+			<!-- 5 · A hostile build: five attacks, each one stopped by a limit of the build container -->
+			<section
+				class="scene"
+				id="s5"
+				aria-label="A hostile build: Hakkochi as a pirate tries five attacks. Break out: no root, no Docker socket. Copy itself: max 256 processes. Hog the CPU: max 1 CPU. Blow up: memory 1 GiB, output 1 GiB. Never stops: removed after 300 seconds."
+			>
+				<h2 class="h">A hostile build</h2>
+				<div class="art" aria-hidden="true"></div>
+			</section>
 
-  <!-- 6 · Node.js apps run too: live once it answers, replaced when it stops answering -->
-  <section class="scene" id="s6" aria-label="Node.js apps run too: Hakkochi keeps running in an open container on the quay. It is live once it answers. When it stops answering, a fresh container takes its place. The memory limit is 512 MiB and our app uses 54 MiB.">
-    <h2 class="h">Node.js apps run too</h2>
-    <div class="art" aria-hidden="true"></div>
-  </section>
+			<!-- 6 · Node.js apps run too: live once it answers, replaced when it stops answering -->
+			<section
+				class="scene"
+				id="s6"
+				aria-label="Node.js apps run too: Hakkochi keeps running in an open container on the quay. It is live once it answers. When it stops answering, a fresh container takes its place. The memory limit is 512 MiB and our app uses 54 MiB."
+			>
+				<h2 class="h">Node.js apps run too</h2>
+				<div class="art" aria-hidden="true"></div>
+			</section>
 
-  <!-- 7 · Who owns what: your projects are yours; the admin can block and delete -->
-  <section class="scene" id="s7" aria-label="Who owns what: two containers, yours and theirs. Yours knocks on theirs and gets 404: your projects are yours. The harbour master, the admin, blocks the other user so that site goes offline, and can delete it. Yours stays live.">
-    <h2 class="h">Who owns what</h2>
-    <div class="art" aria-hidden="true"></div>
-  </section>
+			<!-- 7 · Who owns what: your projects are yours; the admin can block and delete -->
+			<section
+				class="scene"
+				id="s7"
+				aria-label="Who owns what: two containers, yours and theirs. Yours knocks on theirs and gets 404: your projects are yours. The harbour master, the admin, blocks the other user so that site goes offline, and can delete it. Yours stays live."
+			>
+				<h2 class="h">Who owns what</h2>
+				<div class="art" aria-hidden="true"></div>
+			</section>
 
-  <!-- 8 · Next week: the departure board -->
-  <section class="scene" id="s8" aria-label="Next week: a departure board with three planned items: create and delete projects in the dashboard, the admin panel, and deploying from an uploaded source archive. A cargo plane picks up a container and Hakkochi waves it off.">
-    <h2 class="h">Next week</h2>
-    <div class="art" aria-hidden="true"></div>
-  </section>
+			<!-- 8 · Next week: the departure board -->
+			<section
+				class="scene"
+				id="s8"
+				aria-label="Next week: a departure board with three planned items: create and delete projects in the dashboard, the admin panel, and deploying from an uploaded source archive. A cargo plane picks up a container and Hakkochi waves it off."
+			>
+				<h2 class="h">Next week</h2>
+				<div class="art" aria-hidden="true"></div>
+			</section>
 
-  <!-- Bachelor thesis · Season: crash recovery -->
-  <section class="scene bap" id="bap-season" aria-label="Bachelor thesis of Season: crash recovery. A crane carries a container along clone, build, copy and go-live until the power cuts out; both words just are struck through.">
-    <p class="eyebrow">BAP · Season</p>
-    <h2 class="h">"Just build, just deploy" — until a crane cuts out</h2>
-    <p class="sub">Kill or stall a worker mid-pipeline, and neither "just" holds.</p>
-    <div class="art" aria-hidden="true"></div>
-    <ol class="cards pics">
-      <li><div class="pic" aria-hidden="true"></div><p><b>Left behind outside the DB</b>Orphan containers, networks &amp; half-written folders.</p></li>
-      <li><div class="pic" aria-hidden="true"></div><p><b>Lost, or live twice?</b><code>SIGKILL</code> and zombie workers: do leases, fencing &amp; outbox hold?</p></li>
-      <li><div class="pic" aria-hidden="true"></div><p><b>DB says 2, Docker runs 3</b>A crashed build keeps running when attempt 2 starts.</p></li>
-    </ol>
-    <p class="strip"><i>Research question: what stays behind after a worker crash, and how far can recovery go?</i></p>
-  </section>
+			<!-- Bachelor thesis · Season: crash recovery -->
+			<section
+				class="scene bap"
+				id="bap-season"
+				aria-label="Bachelor thesis of Season: crash recovery. A crane carries a container along clone, build, copy and go-live until the power cuts out; both words just are struck through."
+			>
+				<p class="eyebrow">BAP · Season</p>
+				<h2 class="h">"Just build, just deploy" — until a crane cuts out</h2>
+				<p class="sub">Kill or stall a worker mid-pipeline, and neither "just" holds.</p>
+				<div class="art" aria-hidden="true"></div>
+				<ol class="cards pics">
+					<li>
+						<div class="pic" aria-hidden="true"></div>
+						<p><b>Left behind outside the DB</b>Orphan containers, networks &amp; half-written folders.</p>
+					</li>
+					<li>
+						<div class="pic" aria-hidden="true"></div>
+						<p><b>Lost, or live twice?</b><code>SIGKILL</code> and zombie workers: do leases, fencing &amp; outbox hold?</p>
+					</li>
+					<li>
+						<div class="pic" aria-hidden="true"></div>
+						<p><b>DB says 2, Docker runs 3</b>A crashed build keeps running when attempt 2 starts.</p>
+					</li>
+				</ol>
+				<p class="strip"><i>Research question: what stays behind after a worker crash, and how far can recovery go?</i></p>
+			</section>
 
-  <!-- Bachelor thesis · Victoria: routing -->
-  <section class="scene bap" id="bap-victoria" aria-label="Bachelor thesis of Victoria: routing. Caddy is a lighthouse whose beam moves from v1 to v2 while boats, the requests, keep sailing in.">
-    <p class="eyebrow">BAP · Victoria</p>
-    <h2 class="h">Zero-downtime reloads still drop requests</h2>
-    <p class="sub">How close to zero errors can one machine switch versions, and where is Caddy's limit?</p>
-    <div class="art" aria-hidden="true"></div>
-    <ol class="cards">
-      <li data-tone="measured"><b>measured</b>A running request finishes on v1. Stop v1 too early: 502, so drain first.</li>
-      <li data-tone="measured"><b>measured</b>~1 reload in 5 drops a request (310 reloads, ~2 000 req/s).</li>
-      <li data-tone="test"><b>to test</b>Version skew: an old page asks for old files. 404?</li>
-      <li data-tone="limit"><b>known limit</b>WebSockets: one deploy disconnects every project.</li>
-    </ol>
-    <p class="strip"><strong>What I will research:</strong> repeat on our compose stack · define "error" up front · platform fix or Caddy limit?</p>
-  </section>
+			<!-- Bachelor thesis · Victoria: routing -->
+			<section
+				class="scene bap"
+				id="bap-victoria"
+				aria-label="Bachelor thesis of Victoria: routing. Caddy is a lighthouse whose beam moves from v1 to v2 while boats, the requests, keep sailing in."
+			>
+				<p class="eyebrow">BAP · Victoria</p>
+				<h2 class="h">Zero-downtime reloads still drop requests</h2>
+				<p class="sub">How close to zero errors can one machine switch versions, and where is Caddy's limit?</p>
+				<div class="art" aria-hidden="true"></div>
+				<ol class="cards">
+					<li data-tone="measured"><b>measured</b>A running request finishes on v1. Stop v1 too early: 502, so drain first.</li>
+					<li data-tone="measured"><b>measured</b>~1 reload in 5 drops a request (310 reloads, ~2 000 req/s).</li>
+					<li data-tone="test"><b>to test</b>Version skew: an old page asks for old files. 404?</li>
+					<li data-tone="limit"><b>known limit</b>WebSockets: one deploy disconnects every project.</li>
+				</ol>
+				<p class="strip"><strong>What I will research:</strong> repeat on our compose stack · define "error" up front · platform fix or Caddy limit?</p>
+			</section>
 
-  <!-- Bachelor thesis · Levent: modular monolith -->
-  <section class="scene bap" id="bap-levent" aria-label="Bachelor thesis of Levent: modular monolith. A pirate ship with four holds, one per context; a kraken reaches through the bulkheads while the captain watches the compass.">
-    <p class="eyebrow">BAP · Levent</p>
-    <h2 class="h">Four holds, one hull: what slips through?</h2>
-    <p class="sub">Without a check, are boundaries just guidelines?</p>
-    <div class="art" aria-hidden="true"></div>
-    <ol class="cards">
-      <li data-tone="measured"><b>tested</b>Architecture tests fail on a direct reference into another context.</li>
-      <li data-tone="test"><b>to test</b>Back doors: SQL on another schema, reflection, a shared transaction.</li>
-      <li data-tone="limit"><b>known limit</b>One process: one crash takes all four down.</li>
-    </ol>
-    <p class="strip"><strong>What I will research:</strong> find every way in · what catches it · add the cheapest guard</p>
-  </section>
+			<!-- Bachelor thesis · Levent: modular monolith -->
+			<section
+				class="scene bap"
+				id="bap-levent"
+				aria-label="Bachelor thesis of Levent: modular monolith. A pirate ship with four holds, one per context; a kraken reaches through the bulkheads while the captain watches the compass."
+			>
+				<p class="eyebrow">BAP · Levent</p>
+				<h2 class="h">Four holds, one hull: what slips through?</h2>
+				<p class="sub">Without a check, are boundaries just guidelines?</p>
+				<div class="art" aria-hidden="true"></div>
+				<ol class="cards">
+					<li data-tone="measured"><b>tested</b>Architecture tests fail on a direct reference into another context.</li>
+					<li data-tone="test"><b>to test</b>Back doors: SQL on another schema, reflection, a shared transaction.</li>
+					<li data-tone="limit"><b>known limit</b>One process: one crash takes all four down.</li>
+				</ol>
+				<p class="strip"><strong>What I will research:</strong> find every way in · what catches it · add the cheapest guard</p>
+			</section>
 
-  <!-- Bachelor thesis · Jonas: build isolation -->
-  <section class="scene bap" id="bap-jonas" aria-label="Bachelor thesis of Jonas: build isolation. A quay in cross-section as the shared kernel, with the same build under runc, rootless Docker, gVisor and a Firecracker microVM.">
-    <p class="eyebrow">BAP · Jonas</p>
-    <h2 class="h">Separate boxes, shared quay: a container is not a sandbox</h2>
-    <p class="sub"><code>npm ci</code> runs the install scripts of every dependency. How much isolation does an untrusted build need on one machine, and what does each layer cost in build time?</p>
-    <div class="art" aria-hidden="true"></div>
-    <p class="strip"><strong>Green</strong> holds today · <strong>grey</strong> known limit: one shared kernel · <strong>amber</strong> to test on our single host: rootless Docker, gVisor, Firecracker</p>
-  </section>
+			<!-- Bachelor thesis · Jonas: build isolation -->
+			<section
+				class="scene bap"
+				id="bap-jonas"
+				aria-label="Bachelor thesis of Jonas: build isolation. A quay in cross-section as the shared kernel, with the same build under runc, rootless Docker, gVisor and a Firecracker microVM."
+			>
+				<p class="eyebrow">BAP · Jonas</p>
+				<h2 class="h">Separate boxes, shared quay: a container is not a sandbox</h2>
+				<p class="sub">
+					<code>npm ci</code> runs the install scripts of every dependency. How much isolation does an untrusted build need on one machine, and what does each
+					layer cost in build time?
+				</p>
+				<div class="art" aria-hidden="true"></div>
+				<p class="strip">
+					<strong>Green</strong> holds today · <strong>grey</strong> known limit: one shared kernel · <strong>amber</strong> to test on our single host:
+					rootless Docker, gVisor, Firecracker
+				</p>
+			</section>
 
-  <section class="scene bap" id="finale" aria-label="Thank you. On the deck of a black ship, Hakkochi, a pirate with an eyepatch and a wooden leg, dances in with a jar of dirt and a parrot lands on the shoulder.">
-    <p class="eyebrow">Group 02</p>
-    <h2 class="h">Thank you</h2>
-    <p class="sub">Questions?</p>
-    <div class="art" aria-hidden="true"></div>
-  </section>
+			<section
+				class="scene bap"
+				id="finale"
+				aria-label="Thank you. On the deck of a black ship, Hakkochi, a pirate with an eyepatch and a wooden leg, dances in with a jar of dirt and a parrot lands on the shoulder."
+			>
+				<p class="eyebrow">Group 02</p>
+				<h2 class="h">Thank you</h2>
+				<p class="sub">Questions?</p>
+				<div class="art" aria-hidden="true"></div>
+			</section>
 
-  <nav id="controls" aria-label="Presentation controls">
-    <button id="b-toc" aria-label="Contents (T)" title="Contents (T)" aria-expanded="false" aria-controls="toc"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1"/></svg></button>
-    <button id="b-prev" aria-label="Previous slide (Left arrow)"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <button id="b-play" aria-label="Pause (Space)">
-      <svg class="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg>
-      <svg class="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7Z"/></svg>
-    </button>
-    <button id="b-next" aria-label="Next slide (Right arrow)"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
-    <button id="b-replay" aria-label="Replay this slide (R)" title="Replay this slide (R)"><svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 1 0 2.2-5.1M7 3v4.2h4.2"/></svg></button>
-    <button id="b-auto" aria-pressed="false" aria-label="Cinema mode (C)" title="Cinema mode: auto-play and hide controls (C)"><svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM7 6v12M17 6v12M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></button>
-  </nav>
-  <nav id="toc" aria-label="Contents" hidden><ol></ol></nav>
-  <div id="counter" aria-live="polite"><b id="c-cur">01</b> / <span id="c-tot">01</span></div>
-  <div id="progress" role="presentation"><div id="bar"></div></div>
-</div>
+			<nav id="controls" aria-label="Presentation controls">
+				<button id="b-toc" aria-label="Contents (T)" title="Contents (T)" aria-expanded="false" aria-controls="toc">
+					<svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h1M4 12h1M4 18h1" /></svg>
+				</button>
+				<button id="b-prev" aria-label="Previous slide (Left arrow)">
+					<svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg>
+				</button>
+				<button id="b-play" aria-label="Pause (Space)">
+					<svg class="i-pause" viewBox="0 0 24 24"><path d="M9 5v14M15 5v14" /></svg>
+					<svg class="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7Z" /></svg>
+				</button>
+				<button id="b-next" aria-label="Next slide (Right arrow)">
+					<svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+				</button>
+				<button id="b-replay" aria-label="Replay this slide (R)" title="Replay this slide (R)">
+					<svg viewBox="0 0 24 24"><path d="M5 12a7 7 0 1 0 2.2-5.1M7 3v4.2h4.2" /></svg>
+				</button>
+				<button id="b-auto" aria-pressed="false" aria-label="Cinema mode (C)" title="Cinema mode: auto-play and hide controls (C)">
+					<svg viewBox="0 0 24 24"><path d="M3 6h18v12H3zM7 6v12M17 6v12M3 10h4M3 14h4M17 10h4M17 14h4" /></svg>
+				</button>
+			</nav>
+			<nav id="toc" aria-label="Contents" hidden><ol></ol></nav>
+			<div id="counter" aria-live="polite"><b id="c-cur">01</b> / <span id="c-tot">01</span></div>
+			<div id="progress" role="presentation"><div id="bar"></div></div>
+		</div>
 
-<script src="assets/js/gsap.min.js"></script>
-<script src="assets/js/hakkochi-rig.js"></script>
-<script src="assets/js/harbour.js"></script>
-<script src="assets/js/slide1.js"></script>
-<script src="assets/js/slide2.js"></script>
-<script src="assets/js/slide3.js"></script>
-<script src="assets/js/slide4.js"></script>
-<script src="assets/js/slide5.js"></script>
-<script src="assets/js/slide6.js"></script>
-<script src="assets/js/slide7.js"></script>
-<script src="assets/js/slide8.js"></script>
-<script src="assets/js/bap-season.js"></script>
-<script src="assets/js/bap-victoria.js"></script>
-<script src="assets/js/bap-levent.js"></script>
-<script src="assets/js/bap-jonas.js"></script>
-<script src="assets/js/finale.js"></script>
-<script src="assets/js/script.js"></script>
-</body>
+		<script src="assets/js/gsap.min.js"></script>
+		<script src="assets/js/hakkochi-rig.js"></script>
+		<script src="assets/js/harbour.js"></script>
+		<script src="assets/js/slide1.js"></script>
+		<script src="assets/js/slide2.js"></script>
+		<script src="assets/js/slide3.js"></script>
+		<script src="assets/js/slide4.js"></script>
+		<script src="assets/js/slide5.js"></script>
+		<script src="assets/js/slide6.js"></script>
+		<script src="assets/js/slide7.js"></script>
+		<script src="assets/js/slide8.js"></script>
+		<script src="assets/js/bap-season.js"></script>
+		<script src="assets/js/bap-victoria.js"></script>
+		<script src="assets/js/bap-levent.js"></script>
+		<script src="assets/js/bap-jonas.js"></script>
+		<script src="assets/js/finale.js"></script>
+		<script src="assets/js/script.js"></script>
+	</body>
 </html>
