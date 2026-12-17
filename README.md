@@ -171,8 +171,6 @@ A refresh stays on the same slide.
 | [Inter](https://github.com/rsms/inter) | [SIL Open Font License](assets/fonts/OFL-Inter.txt) |
 | [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) | [SIL Open Font License](assets/fonts/OFL-JetBrainsMono.txt) |
 
-The team cards are based on cards made with [GitSkins](https://www.gitskins.com/) from public GitHub profile data.
-
 <div align="center">
 
 ---
